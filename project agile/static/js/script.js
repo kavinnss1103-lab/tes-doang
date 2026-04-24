@@ -142,11 +142,12 @@ document.addEventListener("DOMContentLoaded", function() {
     function applyLanguage(lang) {
         const elements = document.querySelectorAll("[data-en]");
         elements.forEach(el => {
-            el.innerText = lang === "en"
+            el.innerHTML = lang === "en"
                 ? el.getAttribute("data-en")
                 : el.getAttribute("data-id");
         });
     }
+
 });
 
 

@@ -86,7 +86,9 @@ body {
     background: transparent;
     transition: 0.3s ease;
 }
-
+.btn-primary {
+    transition: 0.3s ease;
+}
 /* LIGHT MODE */
 [data-bs-theme="light"] .btn-theme {
     color: #000;
@@ -100,6 +102,16 @@ body {
     transform: translateY(-2px);
     box-shadow: 0 6px 15px rgba(13, 110, 253, 0.4);
 }
+
+[data-bs-theme="light"] .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(13, 110, 253, 0.4);
+}
+
+[data-bs-theme="dark"] .btn-primary:hover {
+    transform: translateY(-2px);
+}
+
 
 /* DARK MODE */
 [data-bs-theme="dark"] .btn-theme {
